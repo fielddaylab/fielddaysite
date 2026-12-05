@@ -12319,13 +12319,20 @@ hr {
   .home-page .carousel-inner > .item[style*="lockesgambit-poster"] {
     background-position-x: 90%;
   }
-  /* The Locke's Gambit logo is far taller per unit width (685x403) than the
-     other hero logos, so a flat 350px cap makes the info panel outgrow the
-     hero on small phones. Scale it to the panel instead. */
-  .home-page #carousel-hero .item .info img[alt="Locke's Gambit game logo"] {
-    max-width: min(260px, 72vw) !important;
-    height: auto;
-  }
+}
+/* The Locke's Gambit logo (685x403) is far taller per unit width than the
+   other hero logos, so the shared 350px width cap rendered it ~206px tall and
+   pushed the panel's description text into the Learn More button. Cap it by
+   height instead so it stays within the same band as the other slides (Bloom
+   is the tallest at ~121px). The cap scales down on small phones via
+   min(..., 22vw) so it never outgrows the panel, and width/height follow the
+   aspect ratio. The !important keeps it winning over the inline
+   style="max-width:350px" on the <img> (and any later width rule), so a fixed
+   width can't squash the logo against max-height. */
+.home-page #carousel-hero .item .info img[alt="Locke's Gambit game logo"] {
+  max-height: min(120px, 22vw) !important;
+  width: auto !important;
+  height: auto !important;
 }
 .singleapp.emerald #app-intro {
   padding: 5vw 0vw 5vw 0vw;
