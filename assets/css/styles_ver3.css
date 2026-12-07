@@ -12306,6 +12306,34 @@ hr {
   width: 31vw;
   height: 14vw;
 }
+.singleapp.lockesgambit .app-hero {
+  background: linear-gradient(99deg, rgba(8, 10, 18, 0.55) 0%, rgba(8, 10, 18, 0.15) 100%), url(../img/home/carousel/lockesgambit-poster.jpg) no-repeat;
+  background-size: cover;
+  background-position: center 25%;
+}
+@media (max-width: 768px) {
+  /* Below 768px the carousel video is display:none, so the poster is the only
+     visual. The Locke's Gambit poster puts its planet/ship in the right third;
+     at the default 50% x-position the phone crop is empty black space, so pull
+     the focal point into frame. */
+  .home-page .carousel-inner > .item[style*="lockesgambit-poster"] {
+    background-position-x: 90%;
+  }
+}
+/* The Locke's Gambit logo (685x403) is far taller per unit width than the
+   other hero logos, so the shared 350px width cap rendered it ~206px tall and
+   pushed the panel's description text into the Learn More button. Cap it by
+   height instead so it stays within the same band as the other slides (Bloom
+   is the tallest at ~121px). The cap scales down on small phones via
+   min(..., 22vw) so it never outgrows the panel, and width/height follow the
+   aspect ratio. The !important keeps it winning over the inline
+   style="max-width:350px" on the <img> (and any later width rule), so a fixed
+   width can't squash the logo against max-height. */
+.home-page #carousel-hero .item .info img[alt="Locke's Gambit game logo"] {
+  max-height: min(120px, 22vw) !important;
+  width: auto !important;
+  height: auto !important;
+}
 .singleapp.emerald #app-intro {
   padding: 5vw 0vw 5vw 0vw;
   text-align: center;
@@ -18336,6 +18364,17 @@ tbody tr {
   max-width: 1000px;
   grid-template-rows: 1fr;
   align-items: stretch;
+}
+@media (max-width: 1131px) {
+  /* The 4th hero slide carries .item-nomobile and is hidden below the 1132px
+     breakpoint by showOrHideOptionalSlides(). Hide its indicator too, or
+     tapping it activates a display:none slide and the hero goes blank. */
+  .home-page ol.carousel-indicators {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .home-page ol.carousel-indicators li.indicator-nomobile {
+    display: none;
+  }
 }
 .home-page ol.carousel-indicators li {
   display: flex;

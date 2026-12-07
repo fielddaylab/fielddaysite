@@ -455,6 +455,7 @@ li.gridder-list:focus-visible {
           <p>A new Game Incubator from Field Day Lab, the UW&ndash;Madison Department of Planning and Landscape Architecture, and Wisconsin DPI. The cohort will co-design a free, browser-based game that introduces youth to the &ldquo;new face&rdquo; of agriculture: robotics, drones, sensors, and AI tools across the farm-to-consumer pipeline, anchored by a farmers-market simulation.</p>
           <p>The incubator community is funded by the Reimagining Next Phase Research Initiative (UW&ndash;Madison) and Wisconsin DPI. The production sponsorship &mdash; the Gameworks sponsorship &mdash; is still being sought. The kickoff event takes place February 4&ndash;5, 2027 on the UW&ndash;Madison campus.</p>
           <a class="button small black" href="https://docs.google.com/document/d/1zrlSgH1G9wnGwyUdYBwmv3JeUBPMFUmJNWMskx9_vHc/edit" target="_blank" rel="noopener" aria-label="Learn More: 2027 Computation and Food Systems (opens in Google Docs)">Learn More</a>
+          <a class="button small black" href="https://docs.google.com/forms/d/e/1FAIpQLScPacvBnEC0QfxaaPKZV-_81vOxabUCRUoGB3-4kg_yDPugSQ/viewform?usp=header" target="_blank" rel="noopener" aria-label="Apply Now: 2027 Computation and Food Systems (opens in Google Forms)">Apply Now</a>
           <a class="button small black" href="mailto:djgagnon@wisc.edu" aria-label="Sponsor this incubator">Sponsor This Incubator</a>
         </div>
       </div>
