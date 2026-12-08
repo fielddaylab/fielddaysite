@@ -19,9 +19,9 @@
                         <a href="play/lockesgambit" class="button yellow filled small">Learn More</a>
                     </div>
                     <span class="scanlines"></span>
-                    <video preload="none" muted loop class="carousel-video">
-                        <source src="assets/video/home/carousel/lockesgambit.mp4" type="video/mp4">
-                    </video>
+                    <div id="app-video" class="app-video">
+                        <iframe src="https://player.vimeo.com/video/1238244911" width="100%" frameborder="0" allowfullscreen></iframe>
+                    </div>
                 </div>
                 <div class="item" style="background-image: url('assets/img/home/carousel/hercules-poster.jpg');">
                     <div class="info">
