@@ -15944,7 +15944,9 @@ hr {
   }
 }
 .play .apps .app-card .app-logo {
-  width: auto;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border-radius: 8px 8px 0px 0px;
   display: block;
   margin: 0 auto;
@@ -15954,6 +15956,7 @@ hr {
   .play .apps .app-card .app-logo {
     width: 25vw;
     height: 25vw;
+    object-fit: cover;
     border-radius: 8px;
     margin: inherit;
   }
