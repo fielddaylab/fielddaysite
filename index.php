@@ -12,16 +12,13 @@
             
             <!-- Wrapper for slides -->
             <div class="carousel-inner" role="listbox">
-                <div class="item active narrow-video" style="background-image: url('assets/img/home/carousel/lockesgambit-poster.jpg');">
+                <div class="item active" style="background-image: url('assets/img/home/carousel/lockesgambit-poster.jpg');">
                     <div class="info">
                         <img src="assets/img/home/carousel/lockesgambit-logo.png" alt="Locke's Gambit game logo" style="max-width:350px;" />
                         <p class="small">Explore a distant star system aboard a microchip fabrication ship, researching materials and designing the chips that keep it flying.</p>
                         <a href="play/lockesgambit" class="button yellow filled small">Learn More</a>
                     </div>
                     <span class="scanlines"></span>
-                    <div id="app-video" class="app-video">
-                        <iframe src="https://player.vimeo.com/video/1238244911" width="100%" frameborder="0" allowfullscreen></iframe>
-                    </div>
                 </div>
                 <div class="item" style="background-image: url('assets/img/home/carousel/hercules-poster.jpg');">
                     <div class="info">
