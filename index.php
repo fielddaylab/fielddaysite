@@ -12,16 +12,13 @@
             
             <!-- Wrapper for slides -->
             <div class="carousel-inner" role="listbox">
-                <div class="item active narrow-video" style="background-image: url('assets/img/home/carousel/lockesgambit-poster.jpg');">
+                <div class="item active" style="background-image: url('assets/img/home/carousel/lockesgambit-poster.jpg');">
                     <div class="info">
                         <img src="assets/img/home/carousel/lockesgambit-logo.png" alt="Locke's Gambit game logo" style="max-width:350px;" />
                         <p class="small">Explore a distant star system aboard a microchip fabrication ship, researching materials and designing the chips that keep it flying.</p>
                         <a href="play/lockesgambit" class="button yellow filled small">Learn More</a>
                     </div>
                     <span class="scanlines"></span>
-                    <video preload="none" muted loop class="carousel-video">
-                        <source src="assets/video/home/carousel/lockesgambit.mp4" type="video/mp4">
-                    </video>
                 </div>
                 <div class="item" style="background-image: url('assets/img/home/carousel/hercules-poster.jpg');">
                     <div class="info">
